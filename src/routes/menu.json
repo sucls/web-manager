@@ -1,0 +1,261 @@
+[
+	{
+		"id": "1",
+		"name": "governance",
+		"text": "数据治理",
+		"icon": "governance",
+		"children": [
+			{
+				"id": "1-1",
+				"name": "metadata",
+				"text": "元数据管理",
+				"icon": "metadata",
+				"children": [
+					{
+						"id": "1-1-1",
+						"name": "indicator",
+						"text": "指标管理",
+						"icon": "indicator",
+						"url": "/governance/metadata/indicator"
+					},
+					{
+						"id": "1-1-2",
+						"name": "group",
+						"text": "分组管理",
+						"icon": "group",
+						"url": "/governance/metadata/group"
+					},
+					{
+						"id": "1-1-3",
+						"name": "catalog",
+						"text": "目录管理",
+						"icon": "catalog",
+						"url": "/governance/metadata/catalog"
+					},
+					{
+						"id": "1-1-4",
+						"name": "metaItem",
+						"text": "数据项管理",
+						"icon": "metaItem",
+						"url": "/governance/metadata/item"
+					}
+				]
+			},
+			{
+				"id": "1-2",
+				"name": "standard",
+				"text": "数据标准",
+				"icon": "standard",
+				"children": [
+					{
+						"id": "1-2-1",
+						"name": "area",
+						"text": "数据处理地",
+						"icon": "area",
+						"url": "/governance/standard/area"
+					},
+					{
+						"id": "1-2-2",
+						"name": "industry",
+						"text": "行业分类",
+						"icon": "industry",
+						"url": "/governance/standard/industry"
+					},
+					{
+						"id": "1-2-3",
+						"name": "rule",
+						"text": "标准规则",
+						"icon": "rule",
+						"url": "/governance/standard/rule"
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "2",
+		"name": "working",
+		"text": "工作目录",
+		"icon": "working",
+		"children": [
+			{
+				"id": "2-1",
+				"name": "myTask",
+				"text": "我的任务",
+				"icon": "task",
+				"url": "/working/task"
+			},
+			{
+				"id": "2-2",
+				"name": "myProject",
+				"text": "我的项目",
+				"icon": "project",
+				"url": "/working/project"
+			},
+			{
+				"id": "2-3",
+				"name": "visualization",
+				"text": "数据可视化",
+				"icon": "visualization",
+				"children": [
+					{
+						"id": "2-3-1",
+						"name": "data-chart",
+						"text": "数据图表",
+						"icon": "dataChart",
+						"url": "/working/visualization/data-chart"
+					},
+					{
+						"id": "2-3-2",
+						"name": "data-map",
+						"text": "数据地图",
+						"icon": "dataMap",
+						"url": "/working/visualization/data-map"
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "3",
+		"name": "tool",
+		"text": "系统工具",
+		"icon": "tool",
+		"children": [
+			{
+				"id": "3-1",
+				"name": "dev-tool",
+				"text": "开发工具",
+				"icon": "wrench",
+				"children": [
+					{
+						"id": "3-1-1",
+						"name": "component",
+						"text": "系统组件",
+						"icon": "component",
+						"url": "/sample/component"
+					},
+					{
+						"id": "3-1-2",
+						"name": "icon",
+						"text": "系统图标",
+						"icon": "icon",
+						"url": "/sample/icon"
+					},
+					{
+						"id": "3-1-3",
+						"name": "layout",
+						"text": "系统布局",
+						"icon": "layout",
+						"url": "/sample/layout"
+					},
+					{
+						"id": "3-1-4",
+						"name": "page",
+						"text": "页面示例",
+						"icon": "table",
+						"url": "/sample/page"
+					}
+				]
+			},
+			{
+				"id": "3-2",
+				"name": "net-resource",
+				"text": "外部资源",
+				"icon": "netResource",
+				"children": [
+					{
+						"id": "3-2-1",
+						"name": "svelte",
+						"text": "Svelte",
+						"icon": "link",
+						"url": "https://svelte.dev/docs/svelte/overview",
+						"type": "window"
+					},
+					{
+						"id": "3-2-2",
+						"name": "svelteKit",
+						"text": "SvelteKit",
+						"icon": "app",
+						"url": "https://svelte.dev/docs/kit/introduction",
+						"type": "window"
+					},
+					{
+						"id": "3-2-3",
+						"name": "shadcnForms",
+						"text": "shadcn Forms",
+						"icon": "link",
+						"url": "https://www.shadcn-svelte.com/docs/forms",
+						"type": "window"
+					}
+				]
+			},
+			{
+				"id": "3-3",
+				"name": "technology-stack",
+				"text": "技术栈",
+				"icon": "layers",
+				"children": [
+					{
+						"id": "3-3-1",
+						"name": "readme",
+						"text": "技术概述",
+						"icon": "book",
+						"url": "/tool/guide/readme"
+					},
+					{
+						"id": "3-3-2",
+						"name": "document",
+						"text": "开发手册",
+						"icon": "bookOpen",
+						"url": "/tool/guide/document"
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "4",
+		"name": "system",
+		"text": "系统管理",
+		"icon": "system",
+		"children": [
+			{
+				"id": "4-1",
+				"name": "user",
+				"text": "用户管理",
+				"icon": "user",
+				"url": "/system/user"
+			},
+			{
+				"id": "4-2",
+				"name": "role",
+				"text": "角色权限",
+				"icon": "role",
+				"children": [
+					{
+						"id": "4-2-1",
+						"name": "roleList",
+						"text": "角色列表",
+						"icon": "approved",
+						"url": "/system/role/list"
+					},
+					{
+						"id": "4-2-2",
+						"name": "permission",
+						"text": "权限配置",
+						"icon": "permission",
+						"url": "/system/role/permission"
+					}
+				]
+			},
+			{
+				"id": "4-3",
+				"name": "setting",
+				"text": "系统设置",
+				"icon": "settings",
+				"url": "/system/setting"
+			}
+		]
+	}
+]
